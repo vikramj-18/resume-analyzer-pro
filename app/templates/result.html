@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>ATS Score: {{ score }}</h1>
+
+<ul>
+    {% for item in feedback %}
+        <li>{{ item }}</li>
+    {% endfor %}
+</ul>
+
+{% if score < 80 %}
+<h2>Would you like to create a better resume?</h2>
+<a href="/generate">
+    <button>Yes</button>
+</a>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+Flask-Login
+Werkzeug
+PyPDF2
+python-docx
+reportlab
+matplotlib
+openai

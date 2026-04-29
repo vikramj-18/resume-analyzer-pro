@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    background-image:url("download.jpg");
+    background-size:cover;
+}
+
+.container {
+    width: 60%;
+    margin: 50px auto;
+    background: rgb(200, 199, 199);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+input, button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}

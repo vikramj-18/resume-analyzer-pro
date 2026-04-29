@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Welcome {{ email }}</h1>
+<h2>Resume Insights Dashboard</h2>
+
+<div style="margin-top:20px;">
+    <canvas id="scoreChart"></canvas>
+</div>
+
+<div style="margin-top:20px;">
+    <a href="/upload">
+        <button>Upload Resume</button>
+    </a>
+
+    <a href="/logout">
+        <button>Logout</button>
+    </a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+const ctx = document.getElementById('scoreChart');
+
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: {{ labels|tojson }},
+        datasets: [{
+            label: 'ATS Metrics',
+            data: {{ chart_values|tojson }}
+        }]
+    },
+    options: {
+        responsive: true
+    }
+});
+</script>
+{% endblock %}
